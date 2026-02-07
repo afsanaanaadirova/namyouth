@@ -1,0 +1,8 @@
+.MuiFormControl-root {
+    width: 100% !important;
+    background-color: #F3F4F6 !important;
+}
+
+.MuiAutocomplete-root {
+    width: 100% !important;
+}

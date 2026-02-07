@@ -1,0 +1,14 @@
+.swal2-styled.swal2-confirm {
+    background-color: black;
+    transition: all 0.3s ease;
+    font-weight: 700;
+}
+
+.swal2-styled.swal2-confirm:hover {
+    background-color: #F0E661;
+    color: black;
+}
+
+.swal2-styled.swal2-confirm:focus {
+    box-shadow: none;
+}
